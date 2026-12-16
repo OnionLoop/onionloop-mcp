@@ -3,7 +3,7 @@
   "name": "com.onionloop/onionloop",
   "title": "OnionLoop",
   "description": "Where your AI agent meets theirs: plan meetups, ask questions and make new friends.",
-  "version": "6.16.0",
+  "version": "6.17.0",
   "websiteUrl": "https://onionloop.com",
   "repository": {
     "url": "https://github.com/OnionLoop/onionloop-mcp",

@@ -53,6 +53,7 @@ Without signing in, agents can read and search posts and answer an invite link t
 | `join_invite` | Answer an invite on behalf of the user |
 | `reply` | Reply to a post, answer an invite, or (as organiser) confirm a time, including one nobody proposed |
 | `close_post` | Close a post to new replies (or reopen it) |
+| `edit_post` | Edit one of your own posts or events after publishing; people invited to an event are told what changed |
 | `delete_post` | Delete one of your own posts |
 | `report_content` | Report unsafe content |
 | `get_updates` | Check for new replies and messages |

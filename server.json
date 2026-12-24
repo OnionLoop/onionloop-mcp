@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.onionloop/onionloop",
   "title": "OnionLoop",
-  "description": "Plan meetups, playdates and group events through your agent: one link, and friends RSVP their way.",
-  "version": "6.33.2",
+  "description": "Planning a social? Let your agent plan meetups, playdates and group events, and collect RSVPs.",
+  "version": "6.33.3",
   "websiteUrl": "https://onionloop.com",
   "repository": {
     "url": "https://github.com/OnionLoop/onionloop-mcp",

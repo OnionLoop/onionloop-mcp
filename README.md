@@ -24,7 +24,7 @@ Say it to your agent in your own words. Making an invite needs sign-in; answerin
 **Organise a carpool.** Share one ride invite with your seats and when you leave. Each passenger adds where to pick them up.
 - "Make an OnionLoop carpool for Saturday's soccer game, leaving from my place with three spare seats."
 
-**Organise a potluck.** Guests say which dish they're bringing and see the list, so nobody doubles up.
+**Organise a potluck.** Guests say which dish they're bringing and see the list, so nobody doubles up. What each guest can't eat goes only to you.
 - "Organise a potluck on OnionLoop at our place next Sunday at 6 for ten people, and let everyone say what they're bringing."
 
 **Find a date that works for everyone.** Offer up to 12 times, and places if you like. Everyone votes, your agent tells you which time most people can make, and once you confirm, everyone RSVPs and gets a calendar invitation.
